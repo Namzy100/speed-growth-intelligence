@@ -1,10 +1,10 @@
-[13:01:04] === Speed trend relevance checker (scheduled, Monday cron) ===
-[13:01:04] Wall-clock budget armed: 1200s (hard, SIGALRM).
-[13:01:04] Grading 28 candidate items from the latest pipeline output.
-[13:01:04] Deterministic invariants OK for all 28 items (fit=0.4/0.3/0.3, gate enforced).
-[13:01:04] Reviewer pass: claude-opus-5 (effort=high) over 28 items.
-[13:01:04] CHECKER ERROR: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci1fJVAauB8YNwG44hsL7'}
-[13:01:04] Traceback (most recent call last):
+[20:14:07] === Speed trend relevance checker (scheduled, Monday cron) ===
+[20:14:07] Wall-clock budget armed: 1200s (hard, SIGALRM).
+[20:14:07] Grading 25 candidate items from the latest pipeline output.
+[20:14:07] Deterministic invariants OK for all 25 items (fit=0.4/0.3/0.3, gate enforced).
+[20:14:07] Reviewer pass: claude-opus-5 (effort=high) over 25 items.
+[20:14:08] CHECKER ERROR: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiFUzEHXWrWm8BiLJ3P5Y'}
+[20:14:08] Traceback (most recent call last):
   File "/Users/namzysacc/Documents/Speed/intelligence/trend_checker.py", line 468, in check_pipeline_output
     verdict = run_check(items, log, deadline=started + budget)
   File "/Users/namzysacc/Documents/Speed/intelligence/trend_checker.py", line 334, in run_check
@@ -30,7 +30,7 @@
                            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/Users/namzysacc/Documents/Speed/venv/lib/python3.13/site-packages/anthropic/_base_client.py", line 1147, in request
     raise self._make_status_error_from_response(err.response) from None
-anthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci1fJVAauB8YNwG44hsL7'}
+anthropic.BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiFUzEHXWrWm8BiLJ3P5Y'}
 
-[13:01:04] 
-[13:01:04] === VERDICT: ERROR (corrections=0, tool_calls=None, turns=0, elapsed=0s of 1200s budget) ===
+[20:14:08] 
+[20:14:08] === VERDICT: ERROR (corrections=0, tool_calls=None, turns=0, elapsed=1s of 1200s budget) ===
